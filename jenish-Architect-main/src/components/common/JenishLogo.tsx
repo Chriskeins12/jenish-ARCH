@@ -1,5 +1,7 @@
 import React from 'react';
-import jenishLogo from '../../assets/images/jenish-logo.jpeg';
+
+// Served from the public folder so the path resolves in production builds.
+const jenishLogo = '/images/jenish-logo.jpeg';
 
 interface JenishLogoProps {
   className?: string;

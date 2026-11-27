@@ -86,7 +86,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenConsultationModa
           <div className="lg:col-span-5 relative flex items-center justify-center">
             <div className="relative w-full h-[400px] sm:h-[480px] lg:h-full min-h-[420px] rounded-xl overflow-hidden border border-[#232733] shadow-2xl group">
               <img
-                src="/src/assets/images/hero_modern_residence_1792390256464.jpg"
+                src="/images/hero_modern_residence_1792390256464.jpg"
                 alt="Architectural residence design by Jenish Architect & Construction"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 referrerPolicy="no-referrer"

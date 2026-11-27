@@ -31,7 +31,7 @@ const CIVIL_STANDARDS: CivilStandard[] = [
     description:
       "Carefully sourced, high-quality construction materials that ensure durability, reliability, and long-term performance.",
     Icon: Layers,
-    image: "/src/assets/images/standards/material-testing.jpg",
+    image: "/images/standards/material-testing.jpg",
     imageAlt: "Engineer performing a concrete slump test on site",
     imagePosition: "object-[center_22%]",
   },
@@ -41,7 +41,7 @@ const CIVIL_STANDARDS: CivilStandard[] = [
     description:
       "Strong structural foundations, engineering precision, and dependable construction techniques.",
     Icon: Frame,
-    image: "/src/assets/images/standards/structural-reinforcement.jpg",
+    image: "/images/standards/structural-reinforcement.jpg",
     imageAlt: "Inspector verifying reinforcement bars and formwork",
     imagePosition: "object-[center_20%]",
   },
@@ -51,7 +51,7 @@ const CIVIL_STANDARDS: CivilStandard[] = [
     description:
       "Accurate measurements, detailed planning, and attention to every construction detail.",
     Icon: DraftingCompass,
-    image: "/src/assets/images/standards/facade-precision.jpg",
+    image: "/images/standards/facade-precision.jpg",
     imageAlt: "Precisely aligned facade and balcony detailing",
     imagePosition: "object-center",
   },
@@ -61,7 +61,7 @@ const CIVIL_STANDARDS: CivilStandard[] = [
     description:
       "Effective waterproofing and preventive measures to protect buildings against moisture and damage.",
     Icon: Droplets,
-    image: "/src/assets/images/standards/waterproofing-application.jpg",
+    image: "/images/standards/waterproofing-application.jpg",
     imageAlt: "Workers applying protective waterproofing membrane to a terrace",
     imagePosition: "object-[center_42%]",
   },
@@ -71,7 +71,7 @@ const CIVIL_STANDARDS: CivilStandard[] = [
     description:
       "Continuous site monitoring, progress tracking, and quality inspections throughout every project stage.",
     Icon: ClipboardCheck,
-    image: "/src/assets/images/standards/drawing-review.jpg",
+    image: "/images/standards/drawing-review.jpg",
     imageAlt: "Project team reviewing construction drawings on site",
     imagePosition: "object-[center_40%]",
   },
@@ -81,7 +81,7 @@ const CIVIL_STANDARDS: CivilStandard[] = [
     description:
       "Following applicable building regulations, construction standards, and workplace safety practices.",
     Icon: ShieldCheck,
-    image: "/src/assets/images/standards/site-safety-ppe.jpg",
+    image: "/images/standards/site-safety-ppe.jpg",
     imageAlt: "Site team in hard hats and safety harnesses on a reinforcement deck",
     imagePosition: "object-[center_20%]",
   },
@@ -141,7 +141,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultationModal })
           <div className="lg:col-span-6">
             <div className="relative rounded-xl overflow-hidden border border-[#232733] shadow-2xl">
               <img
-                src="/src/assets/images/project_villa_horizon_1792390259253.jpg"
+                src="/images/project_villa_horizon_1792390259253.jpg"
                 alt="Architectural villa executed by Jenish Architect & Construction"
                 className="w-full h-[400px] object-cover"
                 referrerPolicy="no-referrer"

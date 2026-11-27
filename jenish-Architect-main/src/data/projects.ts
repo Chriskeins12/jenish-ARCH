@@ -13,11 +13,11 @@ export const COMPLETED_PROJECTS: Project[] = [
     clientType: "Private Estate Owner",
     scope: "Full Architectural Design & Turnkey Civil Construction",
     status: "Completed",
-    heroImage: "/src/assets/images/project_villa_horizon_1792390259253.jpg",
+    heroImage: "/images/project_villa_horizon_1792390259253.jpg",
     gallery: [
-      "/src/assets/images/project_villa_horizon_1792390259253.jpg",
-      "/src/assets/images/hero_modern_residence_1792390256464.jpg",
-      "/src/assets/images/construction_site_framework_1792390258495.jpg"
+      "/images/project_villa_horizon_1792390259253.jpg",
+      "/images/hero_modern_residence_1792390256464.jpg",
+      "/images/construction_site_framework_1792390258495.jpg"
     ],
     overview: "Perched along an elevated coastal promontory, Villa Horizon is a masterwork of exposed formwork concrete, ultra-slim structural glazing, and floating cantilevered terraces. The residence embraces the panoramic sea horizon while buffering harsh sea winds through an aerodynamically calibrated geometric roofline.",
     architecturalPhilosophy: "The design explores the tension between structural mass and spatial weightlessness. By utilizing high-strength post-tensioned slabs, we achieved 6.5-meter column-free cantilevers that appear to hover effortlessly above the infinity reflecting pool.",
@@ -61,11 +61,11 @@ export const COMPLETED_PROJECTS: Project[] = [
     clientType: "Institutional Tech Group",
     scope: "Structural Engineering, Architectural Facade & Project Management",
     status: "Completed",
-    heroImage: "/src/assets/images/project_commercial_tower_1792390258298.jpg",
+    heroImage: "/images/project_commercial_tower_1792390258298.jpg",
     gallery: [
-      "/src/assets/images/project_commercial_tower_1792390258298.jpg",
-      "/src/assets/images/project_civic_center_1792390257987.jpg",
-      "/src/assets/images/construction_site_framework_1792390258495.jpg"
+      "/images/project_commercial_tower_1792390258298.jpg",
+      "/images/project_civic_center_1792390257987.jpg",
+      "/images/construction_site_framework_1792390258495.jpg"
     ],
     overview: "Veridian Headquarters redefines the contemporary commercial workplace by weaving biophilic cascading sky gardens into a 14-story corporate tower. Deep bronze architectural solar fins shield the building envelope while celebrating sculptural verticality.",
     architecturalPhilosophy: "Rather than an isolated glass monolith, Veridian opens vertical breezeways between departments. Deep stepped terraces provide landscaped breakout zones for workers, actively lowering ambient temperatures and filtering urban acoustic noise.",
@@ -104,11 +104,11 @@ export const COMPLETED_PROJECTS: Project[] = [
     clientType: "Municipal Arts Council & Foundation",
     scope: "Architectural Design, Interior Acoustics & Landscape Integration",
     status: "Completed",
-    heroImage: "/src/assets/images/project_civic_center_1792390257987.jpg",
+    heroImage: "/images/project_civic_center_1792390257987.jpg",
     gallery: [
-      "/src/assets/images/project_civic_center_1792390257987.jpg",
-      "/src/assets/images/hero_modern_residence_1792390256464.jpg",
-      "/src/assets/images/project_villa_horizon_1792390259253.jpg"
+      "/images/project_civic_center_1792390257987.jpg",
+      "/images/hero_modern_residence_1792390256464.jpg",
+      "/images/project_villa_horizon_1792390259253.jpg"
     ],
     overview: "A community-focused civic landmark featuring an undulating double-curved timber canopy that mirrors surrounding foothills. The structure houses dual exhibition galleries, a 300-seat acoustic auditorium, and an open civic courtyard.",
     architecturalPhilosophy: "Architecture as civic invitation. The pavilion's fluid timber fins transition from structural roof beams into functional shade canopies and perimeter seating, erasing boundaries between public parkland and museum.",
@@ -145,10 +145,10 @@ export const COMPLETED_PROJECTS: Project[] = [
     clientType: "Private Family Office",
     scope: "Comprehensive Design-Build Architecture & Landscaping",
     status: "Completed",
-    heroImage: "/src/assets/images/hero_modern_residence_1792390256464.jpg",
+    heroImage: "/images/hero_modern_residence_1792390256464.jpg",
     gallery: [
-      "/src/assets/images/hero_modern_residence_1792390256464.jpg",
-      "/src/assets/images/project_villa_horizon_1792390259253.jpg"
+      "/images/hero_modern_residence_1792390256464.jpg",
+      "/images/project_villa_horizon_1792390259253.jpg"
     ],
     overview: "Nestled into a serene mountain saddle, this private retreat balances monolithic board-marked concrete with warm oiled teak paneling and infinity-edge water reflections. Designed for contemplative retreat and multigenerational gatherings.",
     architecturalPhilosophy: "Subtractive architecture: carving out volumes from solid stone and concrete to create protected courtyards that frame the setting sun and dramatic monsoon mountain cloudscapes.",
@@ -184,7 +184,7 @@ export const ONGOING_PROJECTS: OngoingProject[] = [
     expectedHandover: "Q3 2026",
     progressPercentage: 68,
     currentPhase: "Superstructure Level 18 Slab Casting & Facade Glazing",
-    heroImage: "/src/assets/images/construction_site_framework_1792390258495.jpg",
+    heroImage: "/images/construction_site_framework_1792390258495.jpg",
     siteEngineer: "Jenish Senior Resident Construction Manager",
     safetyRecord: "420+ Days Zero-Lost-Time Incident Record",
     recentUpdate: "Completed Level 18 post-tensioned slab pour. Unitized double-glazed facade panels installed up to Level 11. Core plumbing shafts pressure-tested.",
@@ -239,7 +239,7 @@ export const ONGOING_PROJECTS: OngoingProject[] = [
     expectedHandover: "Q4 2026",
     progressPercentage: 45,
     currentPhase: "Core Structural Framing & Shear Wall Formwork",
-    heroImage: "/src/assets/images/project_commercial_tower_1792390258298.jpg",
+    heroImage: "/images/project_commercial_tower_1792390258298.jpg",
     siteEngineer: "Lead Civil Infrastructure Engineer",
     safetyRecord: "100% PPE Compliance & Daily Tool-Box Audits",
     recentUpdate: "Erected secondary tower crane. Level 7 floor slab rebar binding underway with rigorous ultrasonic weld inspection.",
@@ -283,7 +283,7 @@ export const ONGOING_PROJECTS: OngoingProject[] = [
     expectedHandover: "Q1 2026",
     progressPercentage: 82,
     currentPhase: "Finishing, Custom Joinery & Landscaping",
-    heroImage: "/src/assets/images/hero_modern_residence_1792390256464.jpg",
+    heroImage: "/images/hero_modern_residence_1792390256464.jpg",
     siteEngineer: "Senior Architectural Project Coordinator",
     safetyRecord: "Zero Incident Site across 300+ working days",
     recentUpdate: "Installing imported micro-cement floor finishes. Infinity pool waterproofing verified via 72-hour hydrostatic test.",
